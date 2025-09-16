@@ -3,11 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>홍길동 | 포트폴리오</title>
+    <title>양소울 | 포트폴리오</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
+    <canvas id="background-canvas"></canvas>
     <div class="container">
         <header class="profile-header">
             <img src="mark.png" alt="프로필 사진" class="profile-img">
@@ -17,33 +18,15 @@
                 <a href="#" target="_blank"><i class="fab fa-github"></i></a>
                 <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
                 <a href="#" target="_blank"><i class="fas fa-blog"></i></a>
-                <a href="#projects"><i class="fas fa-briefcase"></i></a>
+                <a href="projects.html"><i class="fas fa-briefcase"></i></a>
             </div>
         </header>
-
-        <main class="content-section">
-            <section id="projects">
-                <h2>프로젝트</h2>
-                <div class="projects-grid">
-                    <div class="project-card">
-                        <h3>프로젝트 A</h3>
-                        <p>React와 TypeScript를 사용한 개인 포트폴리오 웹사이트입니다.</p>
-                    </div>
-                    <div class="project-card">
-                        <h3>프로젝트 B</h3>
-                        <p>Vue.js 기반의 실시간 채팅 애플리케이션입니다.</p>
-                    </div>
-                    <div class="project-card">
-                        <h3>프로젝트 C</h3>
-                        <p>Node.js와 Express로 구축한 REST API 서버입니다.</p>
-                    </div>
-                </div>
-            </section>
-        </main>
-
-        <footer class="main-footer">
-            <p>&copy; 2025 홍길동. All Rights Reserved.</p>
-        </footer>
     </div>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 양소울 All Rights Reserved.</p>
+    </footer>
+    
+    <script src="background.js"></script>
 </body>
 </html>
